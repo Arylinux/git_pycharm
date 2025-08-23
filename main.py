@@ -7,3 +7,6 @@ def factorial(n):
 # مثال استفاده از تابع:
 number = int(input("لطفا یک عدد وارد کنید: "))
 print("فاکتوریل", number, "برابر است با:", factorial(number))
+
+for i in range(10):
+    print(i)
